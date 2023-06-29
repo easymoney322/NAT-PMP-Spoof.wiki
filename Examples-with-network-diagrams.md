@@ -12,7 +12,7 @@ Of course, we can use more arguments to make mappings fit better, to provide dat
 `NAT-PMP-Spoofer.exe -DA 192.168.1.228 -DM b1:6b:00:b5:ba:be -SM ba:be:de:fe:c8:ed -GW 192.168.1.1 -GM c1:5c:00:0d:06:1e -PH 80 -PO 8080 -TCP -T 1299`
 
 However, if our device is behind another Router\Gateway\VLAN\Any device that would separate us from using the same broadcast domain, it will be more complicated:
-![Network 2](https://github.com/easymoney322/NAT-PMP-Spoof/assets/20065717/4e9dade8-4a86-439a-bc1c-9be6503189cd)
+![Network 2](https://github.com/easymoney322/NAT-PMP-Spoof/assets/20065717/c2bda7bd-cab5-46c9-b2ae-07cc62c5d616)
 
 In this case, we must adjust our launch arguments accordingly:
 
